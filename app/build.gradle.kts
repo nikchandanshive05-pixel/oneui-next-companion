@@ -56,9 +56,6 @@ dependencies {
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-extended")
 
-    // One UI 9 Glass Blur (compatible with AGP 8.7.3 & compileSdk 35)
-    implementation("dev.chrisbanes.haze:haze:1.1.0")
-
     // Shizuku & Hidden API Bypass for privileged system control without root
     implementation("dev.rikka.shizuku:api:13.1.5")
     implementation("dev.rikka.shizuku:provider:13.1.5")
